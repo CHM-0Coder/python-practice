@@ -12,3 +12,4 @@ def number_pattern(n):
             pattern += ' '
 
     return pattern
+print(number_pattern(4))
