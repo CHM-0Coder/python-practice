@@ -67,6 +67,7 @@ My Python practice exercises covering strings, numbers, operators, conditionals,
 | `build_a_caesar_cipher.py` | Caesar cipher in Python with encrypt and decrypt functions that shift letters of either case by 1-25 and validate the shift value. | 
 | `build_a_RPG_character.py` | RPG character creator that validates user input and generates character profiles using strength, intelligence, and charisma stats. | 
 | `build_a_PIN_extractor.py` | Extracts a PIN from each poem in a list by taking the word at each line's index using loops, `enumerate()` and bounds checks |
+| `number_pattern_generator.py` | Python function that returns the numbers 1 through n as a space-separated string, with validation for invalid input. |
 
 ## Purpose
 
